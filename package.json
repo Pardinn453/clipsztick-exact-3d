@@ -1,0 +1,24 @@
+{
+  "name": "clipsztick-exact",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recriacao 3D cel-shaded fiel quadro a quadro no estilo @clipsztick (1920x1080, 30fps, Three.js + Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "render:gpu": "node scripts/render.mjs --gl=angle",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.290",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/three": "0.175.0",
+    "typescript": "5.8.2"
+  }
+}
